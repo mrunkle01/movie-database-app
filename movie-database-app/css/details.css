@@ -1,0 +1,7 @@
+.hero-strip{
+    /*90deg means lft to right and the colors are what is being faded into*/
+    background: linear-gradient(90deg,mediumslateblue,slateblue,blueviolet,darkslateblue,rebeccapurple);
+}
+.credit{
+    color:white
+}
